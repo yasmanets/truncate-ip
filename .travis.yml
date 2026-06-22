@@ -4,6 +4,7 @@ node_js:
 - "6.12"
 - "7.10"
 - "8.9"
+- "22.18"
 - node
 sudo: false
 after_success: npm run coverage
